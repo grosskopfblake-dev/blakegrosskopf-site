@@ -1,4 +1,23 @@
 /* Central site configuration. Edit here to change nav, contact, or certs sitewide. */
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+
+/**
+ * Append a short content hash of a file in public/ as a `?v=` query, so the URL
+ * changes automatically whenever the file changes — busting browser/CDN caches
+ * on every deploy. Falls back to the plain path if the file isn't present at
+ * build time (e.g. before the PDF is added). Runs once per build in Node.
+ */
+function versioned(publicPath: string): string {
+  try {
+    const abs = new URL('../../public' + publicPath, import.meta.url);
+    const hash = createHash('sha256').update(readFileSync(abs)).digest('hex').slice(0, 8);
+    return `${publicPath}?v=${hash}`;
+  } catch {
+    return publicPath;
+  }
+}
+
 export const site = {
   name: 'Blake Grosskopf',
   domain: 'blakegrosskopf.com',
@@ -17,7 +36,8 @@ export const site = {
     linkedinHandle: 'in/blakegrosskopf',
   },
   // Resume PDF — drop the file at public/blake-grosskopf-resume.pdf to enable the download.
-  resume: '/blake-grosskopf-resume.pdf',
+  // versioned() appends a content hash so updating the PDF auto-busts caches.
+  resume: versioned('/blake-grosskopf-resume.pdf'),
   nav: [
     { label: 'Work', href: '/work/' },
     { label: 'Writing', href: '/writing/' },
