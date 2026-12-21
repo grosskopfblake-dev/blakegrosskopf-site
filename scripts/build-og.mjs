@@ -23,7 +23,7 @@ const EYEBROW = 'OFFENSIVE SECURITY RESEARCH · RED TEAM';
 const LINE_1 = 'I build cloud &amp; enterprise';
 const LINE_2_LEAD = 'labs, then break';
 const LINE_2_TAIL = ' them.';
-const CERTS = 'SC-900 · CARTP · SC-500 · PNPT';
+const CERTS = 'SC-900 · CARTP · PNPT · SC-500';
 const DOMAIN = 'blakegrosskopf.com';
 
 /* Tokens mirrored from src/styles/tokens.css (dark, the brand default) */

@@ -47,9 +47,9 @@ export const site = {
   // Cert spine, in the order I'm working it: held → active → target.
   certs: [
     { id: 'SC-900', name: 'Security, Compliance & Identity Fundamentals', state: 'held' as const },
-    { id: 'CARTP', name: 'Cloud Attack & Red Team Professional', state: 'active' as const },
+    { id: 'CARTP', name: 'Cloud Attack & Red Team Professional', state: 'held' as const },
+    { id: 'PNPT', name: 'Practical Network Penetration Tester', state: 'active' as const },
     { id: 'SC-500', name: 'Cloud & AI Security Engineer', state: 'target' as const },
-    { id: 'PNPT', name: 'Practical Network Penetration Tester', state: 'target' as const },
   ],
 };
 
