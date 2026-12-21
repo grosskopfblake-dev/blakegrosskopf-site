@@ -47,8 +47,13 @@ first finding.
 
 Everything lived in **Obsidian**. Linked pages and fast search made it easy to keep
 notes centralized and jump between a technique, the tool it uses, and the module it came
-from. The vault synced across my machines with **Syncthing**, so the same notes were
-there whether I was on my desktop or my laptop.
+from.
+
+To move the vault between machines I used **Syncthing** instead of a cloud drive. It
+syncs **device to device over encrypted connections**, so my notes were never uploaded
+to or stored on a third-party service. It's the same principle I'd apply on an
+engagement: sensitive data moves directly between machines you control, and nowhere
+else.
 
 The vault was organized so notes got more refined as they moved through it:
 
