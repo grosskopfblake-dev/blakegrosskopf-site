@@ -8,9 +8,7 @@ heroAlt: "A looping diagram of orient, enumerate, record, and drill."
 ---
 
 
-I passed **CARTP**. This post is about the process that got me there, not the exam
-itself: the loop I ran through the course and labs, how I kept notes, and how I handled
-the stretches where nothing was working.
+I passed **CARTP**. Here's the process I used to get there.
 
 ## The loop
 
