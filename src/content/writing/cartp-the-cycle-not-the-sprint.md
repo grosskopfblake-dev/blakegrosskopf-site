@@ -92,9 +92,9 @@ didn't document.
 
 ## Next: PNPT
 
-Next up is **PNPT**, which moves the work from cloud identity back toward internal
+Next up is **PNPT**, which will move the work from cloud identity back toward internal
 networks, Active Directory, and a full report-and-debrief style engagement. Different
-terrain, same loop. I'm starting it the way I finished this one: a fresh vault, an empty
+terrain, same loop. When I start it, I'll start it the way I finished this one: a fresh vault, an empty
 inbox, and a cycle I already trust.
 
 ## The takeaway

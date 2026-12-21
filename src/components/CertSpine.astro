@@ -1,6 +1,6 @@
 ---
 import { site } from '../lib/site';
-const stateLabel: Record<string, string> = { held: 'Completed', active: 'Active', target: 'Target' };
+const stateLabel: Record<string, string> = { held: 'Completed', active: 'Active', target: 'Target', next: 'Next' };
 ---
 <ul class="certs" aria-label="Certification progress" data-reveal>
   {site.certs.map((c, i) => (
@@ -41,7 +41,7 @@ const stateLabel: Record<string, string> = { held: 'Completed', active: 'Active'
   .cert.is-active { border-color: var(--verm); }
   .cert.is-active .cert-state { color: var(--verm-hot); }
   .cert.is-active .cert-state::before { background: var(--verm); box-shadow: 0 0 0 3px var(--glow); }
-  .cert.is-target .cert-state::before { background: transparent; border: 1px solid var(--fg-3); }
+  .cert.is-target .cert-state::before, .cert.is-next .cert-state::before { background: transparent; border: 1px solid var(--fg-3); }
   /* Connectors only exist in the single-row layout; below that the cards read
      top-to-bottom on their own and an arrow would point at nothing. */
   .cert-sep { display: none; position: absolute; right: -0.5rem; top: 50%; transform: translateY(-50%); color: var(--fg-3); font-size: 0.8rem; z-index: 1; }
@@ -53,7 +53,7 @@ const stateLabel: Record<string, string> = { held: 'Completed', active: 'Active'
      heartbeat. Shared observer drives it (.certs.is-in) — no extra JS. ---- */
   .cert.is-held .cert-sep { color: var(--verm); }
   .cert.is-active .cert-sep { color: var(--verm-hot); }
-  .cert.is-target .cert-sep { color: var(--fg-3); }
+  .cert.is-target .cert-sep, .cert.is-next .cert-sep { color: var(--fg-3); }
 
   /* the spine paints immediately; its parts do the animating */
   .certs[data-reveal] { opacity: 1; transform: none; transition: none; }
