@@ -31,10 +31,26 @@ So I ran the same cycle every session:
 None of this is new. The value was in running it the same way every time, especially
 late in a long session.
 
+## Simple entry, then the loop
+
+[Operation Vermillion Drift](/work/operation-vermillion-drift/) is the clearest example
+of this loop in my own work. It started with **one public-facing URL**. Nothing exotic.
+Enumerate what it exposes, take what it gives you, re-orient as whoever you are now,
+enumerate again. A few turns of that took it from an anonymous web request to
+**Contributor on the resource group**.
+
+That's the pattern in cloud: **the entry point is usually something simple**, like an
+exposed URL or a misconfigured storage blob. **The depth comes from the loop**, not the
+first finding.
+
 ## Note taking
 
-I kept a dedicated vault for the course, organized so notes got more refined as they
-moved through it:
+Everything lived in **Obsidian**. Linked pages and fast search made it easy to keep
+notes centralized and jump between a technique, the tool it uses, and the module it came
+from. The vault synced across my machines with **Syncthing**, so the same notes were
+there whether I was on my desktop or my laptop.
+
+The vault was organized so notes got more refined as they moved through it:
 
 - **Inbox:** raw capture during labs. Speed over structure.
 - **Course notes:** one page per module, rewritten in my own words after each pass.
@@ -69,8 +85,7 @@ step for being stuck instead of just trying harder:
 ## What I'm taking forward
 
 CARTP deepened how I look at cloud identity as an attack surface, particularly tokens,
-trust relationships, and the boundary between on-prem and cloud. It builds directly on
-my lab work in [Operation Vermillion Drift](/work/operation-vermillion-drift/).
+trust relationships, and the boundary between on-prem and cloud.
 
 The bigger takeaway is the methodology. Orient, enumerate, record, drill is how I
 approach every lab now, and documenting each step as I go is also what makes it possible
