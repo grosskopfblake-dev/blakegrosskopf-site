@@ -1,19 +1,14 @@
 ---
 title: "CARTP: the cycle, not the sprint"
-description: "I passed the Certified Az Red Team Professional exam. This isn't a walkthrough, and it never will be. It's the operating loop that got me there: orient, enumerate, record, drill, repeat, and why the notes mattered more than any single technique."
+description: "I passed the Certified Az Red Team Professional exam. This is the operating loop that got me there: orient, enumerate, record, drill, repeat, and why the notes mattered more than any single technique."
 date: 2026-12-21
 tags: ["cartp", "red-team", "azure", "entra-id", "methodology", "certification"]
 related: ["operation-vermillion-drift"]
 heroAlt: "A looping diagram of orient, enumerate, record, and drill."
 ---
 
-I passed CARTP. If you came here for the exam, I'm going to disappoint you on purpose:
-no environment details, no paths, no flags, no hints. That's the deal you agree to when
-you sit it, and it's a good deal. The exam is only worth something if the next person
-has to earn it the same way.
-
-What I can share is the part that actually transfers: the loop I ran for months, and
-the habits that made the exam feel like one more turn of it instead of a cliff.
+I passed CARTP. This post covers the loop I ran for months to get there, and the habits
+that made the exam feel like one more turn of it instead of a cliff.
 
 ## The exam rewards a cycle, not a burst
 
@@ -103,3 +98,7 @@ Practical certs don't test whether you've seen a technique. They test whether yo
 keep a clear head and a clean record across a long, ambiguous chain of small wins. Build
 the cycle, keep the notes like they're part of your toolkit, and drill what you fumble.
 The exam is just one more turn of the loop.
+
+---
+
+*No exam content is shared in this post.*
